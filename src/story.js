@@ -1,5 +1,13 @@
 // src/story.js
-export const STORY_TEXT = `A Somali man who attempted to enter the United Kingdom illegally has sued the British government, alleging that authorities failed to rescue him after his dinghy capsized in the English Channel. According to the filing, the man set out from the French coast in a small inflatable boat, and when it capsized he entered the water, where he says a passing rescue craft ignored his distress and left him to drift until a fishing vessel recovered him; the suit claims the failure to rescue caused him lasting harm and the loss of his dinghy. Legal commentators have been unsparing in their reaction, comparing the case to a burglar who hurts himself breaking into a home and then sues the homeowner. "It is like the burglar who sues you when they hurt themselves breaking into your house," one commentary argued, while noting that courts are unlikely to impose a duty of rescue on people who enter a country unlawfully. The case is expected to test the limits of maritime rescue obligations and the duties a state owes to those who arrive illegally.`;
+export const STORY_TEXT = `A new red‑band trailer has arrived for The Third Parent, the upcoming horror film starring Crispin Glover, Rob Lowe, and Roselyn Sanchez. Based on the viral creepypasta stories by writer Elias Witherow, the film brings one of the internet’s most disturbing horror creations to the big screen, with Glover taking on the role of the sinister Tommy Taffy. The Third Parent will receive a nationwide theatrical release on January 22, 2027, through Bleecker Street.
+
+The movie marks the feature directorial debut of producer David Michaels, who also wrote the screenplay. Bleecker Street acquired the North American distribution rights from Walters Media Group.
+
+The Third Parent takes place amidst a Fourth of July celebration when a disturbing figure named Tommy Taffy emerges, disguising himself as a human to infiltrate a suburban neighborhood and impose authoritarian rule over an unsuspecting family.
+
+Gary Michael Walters is producing the film for Walters Media Group, which retains ownership of the intellectual property. Lowe is producing with Spencer Young for Enfant Terrible, alongside Jonathan Halperyn and Daniel Kresmery for Hero Squared. Executive producers include Jack Roberts for Lesnik Entertainment, Drake Dowd and Kristen Gilot‑Dowd for Dowd Films, and Andrew Karpen and Kent Sanderson for Bleecker Street.
+
+When the film was first announced, Bleecker Street’s Andrew Karpen and Kent Sanderson shared their enthusiasm for the project, saying, “Crispin Glover’s Tommy Taffy will be the next great horror villain. With Gary’s incredible track record as a producer and David’s strong vision, anchored by Rob Lowe and Roselyn Sanchez’ compelling performances, we believe this will be a singular and terrifying theatrical experience.”`;
 
 export function showStory() {
   // If an overlay already exists, just show it
